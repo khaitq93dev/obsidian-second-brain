@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
+- `/podcast [url]` — new research-toolkit command. Accepts Apple Podcasts URLs (resolved to RSS via free iTunes Lookup API) or RSS feed URLs. Prefers `<podcast:transcript>` tag → Whisper API (if `OPENAI_API_KEY` set) → show-notes fallback. Summarizes via Grok and saves an AI-first note to `Research/Podcasts/`. Adds `type: podcast` schema to `references/ai-first-rules.md`. Spotify URLs not supported (DRM).
 - `CODE_OF_CONDUCT.md` (Contributor Covenant v2.1)
 - `CONTRIBUTING.md` with full contributor guide
 - `CLAUDE.md` at repo root for contributor-facing operating instructions
